@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CLEAR-REFLECTION | Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="logo.ico" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <!-- <div class="logo"><img src="logo.png" alt="" width="70px" height="70px"></div> -->
+    <div class="name"><h1>CLEAR-REFLECTION</h1></div>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+ 
+  <!-- HERO -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Reflect Beauty, Reflect Life</h1>
+      <p>Luxury mirrors designed to illuminate your world with clarity and elegance.</p>
+      <button class="btn" onclick="location.href='products.html'">Explore Mirrors</button>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="feature-card">
+      <a href="products.html">
+        <img src="https://rukemirrors.co.uk/wp-content/uploads/2025/01/lustro-do-przedpokoju-katerint-przyblizenie.jpg" alt="Mirror Design">
+        <h3>Elegant Designs</h3>
+        <p>Experience sophistication in every reflection.</p>
+      </a>
+    </div>
+    <div class="feature-card">
+      <a href="products.html">
+        <img src="https://5.imimg.com/data5/ECOM/Default/2024/3/405548774/KO/OT/OC/9107407/asymmetricalrectangularbathroommirrorwithpolishededges02-500x500.jpg" alt="Mirror Quality">
+        <h3>Premium Quality</h3>
+        <p>Crafted with the finest materials for a lasting shine.</p>
+      </a>
+    </div>
+    <div class="feature-card">
+      <a href="products.html">
+        <img src="https://m.media-amazon.com/images/I/71rRlFVClHL._UF894,1000_QL80_.jpg" alt="Modern Mirror">
+        <h3>Modern Touch</h3>
+        <p>Perfect blend of art and technology for your home.</p>
+      </a>
+    </div>
+  </section>
+  
+<!-- Signup Modal -->
+<div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="signupModalLabel">Sign Up</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="signupForm" action="/signup" method="POST"> <!-- Update action to your signup API endpoint -->
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="nameInput" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="nameInput" name="name" required />
+            </div>
+            <div class="mb-3">
+              <label for="emailInput" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="emailInput" name="email" required />
+            </div>
+            <div class="mb-3">
+              <label for="passwordInput" class="form-label">Password</label>
+              <input type="password" class="form-control" id="passwordInput" name="password" required minlength="6" />
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-primary">Sign Up</button>
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Transform Your Space Today!</h2>
+    <p>Order your mirror now and enjoy elegance that lasts forever.</p>
+    <button class="btn" onclick="location.href='products.html'">Shop Now</button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4">
+        <!-- Column 1: Logo & Description -->
+        <div class="col-lg-4 col-md-6">
+          <h4 class="footer-logo">Clear-Reflection</h4>
+          <p>
+            Premium designer mirrors handcrafted to perfection. Explore LED, bathroom, and decorative mirrors designed to enhance every space.
+          </p><br>
+        </div>
+         
+        <!-- Column 2: Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+  
+        <!-- Column 3: Categories -->
+        <div class="col-lg-3 col-md-6">
+          <h5>Categories</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#">LED Mirrors</a></li>
+            <li><a href="#">Wall Mirrors</a></li>
+            <li><a href="#">Decorative Mirrors</a></li>
+            <li><a href="#">Bathroom Mirrors</a></li>
+          </ul>
+        </div>
+  
+        <!-- Column 4: Contact -->
+        <div class="col-lg-3 col-md-6">
+          <h5>Contact Us</h5>
+          <ul class="list-unstyled contact-info">
+            <li><i class="bi bi-geo-alt-fill"></i> 123 Reflection Ave, Karachi, Pakistan</li>
+            <li><i class="bi bi-envelope-fill"></i> info@clearreflection.com</li>
+            <li><i class="bi bi-telephone-fill"></i> +92 300 1234567</li>
+          </ul>
+          <div class="social-icons mt-3">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-pinterest"></i></a>
+          </div>
+        </div>
+      </div> 
+  
+      <hr class="footer-divider" />
+  
+      <div class="text-center mt-3">
+        <p class="mb-0">&copy; 2025 Clear-Reflection. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const signupModal = new bootstrap.Modal(document.getElementById('signupModal'));
+      signupModal.show();
+    });
+  </script>
+  
+</body>
+</html>
